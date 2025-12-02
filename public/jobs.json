@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Frontend Developer",
+    "company": "ABC Corp",
+    "location": "Remote",
+    "category": "IT",
+    "jobType": "Full-Time",
+    "description": "Work on React applications."
+  },
+  {
+    "id": 2,
+    "title": "Backend Developer",
+    "company": "XYZ Ltd",
+    "location": "Bangalore",
+    "category": "IT",
+    "jobType": "Full-Time",
+    "description": "Work on Node.js APIs."
+  },
+  {
+    "id": 3,
+    "title": "UI/UX Designer",
+    "company": "DesignCo",
+    "location": "Mumbai",
+    "category": "Design",
+    "jobType": "Part-Time",
+    "description": "Create stunning UI designs."
+  }
+]
